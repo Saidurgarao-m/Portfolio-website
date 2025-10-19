@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Your Name — Portfolio</title>
+  <meta name="description" content="Personal portfolio of Your Name: projects, skills, and contact." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#home">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav" aria-label="Primary">
+      <a href="#home" class="logo">YourName</a>
+      <button class="nav-toggle" aria-expanded="false" aria-controls="primary-navigation" aria-label="Toggle navigation">☰</button>
+      <ul id="primary-navigation" class="nav-list">
+        <li><a href="#home" class="active">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="section hero" aria-label="Home">
+      <div class="hero-content">
+        <h1>Hi, I’m Your Name</h1>
+        <p>Front-end Developer crafting accessible, performant web experiences.</p>
+        <div class="hero-cta">
+          <a class="btn" href="#projects">View Projects</a>
+          <a class="btn secondary" href="#contact">Contact Me</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section about" aria-label="About">
+      <h2>About</h2>
+      <p>
+        I’m a developer who enjoys building responsive UIs, clean design systems, and
+        smooth interactions. I focus on accessibility, maintainability, and clear code.
+      </p>
+      <ul class="tags" aria-label="Skills">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>React</li>
+        <li>Node.js</li>
+      </ul>
+    </section>
+
+    <section id="projects" class="section projects" aria-label="Projects">
+      <h2>Projects</h2>
+      <div class="grid">
+        <article class="card">
+          <div class="card-body">
+            <h3>Project One</h3>
+            <p>Responsive landing page with accessible components and modern CSS.</p>
+            <div class="card-actions">
+              <a class="btn small" href="#" aria-label="Open Project One demo">Live</a>
+              <a class="btn small secondary" href="#" aria-label="Open Project One source code">Code</a>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>Project Two</h3>
+            <p>Interactive gallery with lazy-loading and smooth animations.</p>
+            <div class="card-actions">
+              <a class="btn small" href="#">Live</a>
+              <a class="btn small secondary" href="#">Code</a>
+            </div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <h3>Project Three</h3>
+            <p>Dashboard widgets with theme support and keyboard navigation.</p>
+            <div class="card-actions">
+              <a class="btn small" href="#">Live</a>
+              <a class="btn small secondary" href="#">Code</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact" aria-label="Contact">
+      <h2>Contact</h2>
+      <form id="contact-form" class="form" novalidate>
+        <div class="field">
+          <label for="name">Name</label>
+          <input id="name" name="name" type="text" required />
+        </div>
+        <div class="field">
+          <label for="email">Email</label>
+          <input id="email" name="email" type="email" required />
+        </div>
+        <div class="field">
+          <label for="message">Message</label>
+          <textarea id="message" name="message" rows="5" required></textarea>
+        </div>
+        <button type="submit" class="btn">Send</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <small>© <span id="year"></span> Your Name. All rights reserved.</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
